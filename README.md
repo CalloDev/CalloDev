@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Callo 👋</h1>
 
-<!--
-**CalloDev/CalloDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Advanced Roblox Scripter — clean, scalable systems in Luau</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://callodevelops.com">Portfolio</a> ·
+  <a href="https://discord.com/users/559133985561640961">Discord</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠️ 5+ years scripting Roblox — Luau, OOP, ECS
+- 🎮 Scripter for **Dupoint County Jail** (11M+ visits) and **Warship Roleplay** (22M+ visits)
+- 📈 50M+ visits across projects I've contributed to
+- 🌱 Learning C# as a next step
+- 📫 Reach me on Discord: **CalloDevelops**
