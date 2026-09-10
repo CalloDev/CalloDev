@@ -8,7 +8,6 @@
 </p>
 
 - 🛠️ 5+ years scripting Roblox — Luau, OOP, ECS
-- 🎮 Scripter for **Dupoint County Jail** (11M+ visits) and **Warship Roleplay** (22M+ visits)
 - 📈 50M+ visits across projects I've contributed to
 - ❓ Feel free to ask me questions about my work or if you need assistance!
 - 📫 Reach me on Discord: **CalloDevelops**
